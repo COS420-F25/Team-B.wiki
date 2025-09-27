@@ -13,4 +13,13 @@ To keep our project on track and make sure everyone is informed, all team member
 
 * Meeting Announcements – It may be used to confirm or update meeting times, especially if changes are made at the last minute.
 
-* Major Project Updates – It may be used only for big changes that affect the entire group (e.g., the professor updated assignment requirements, topic change, new submission link).
+* Major Project Updates – It may be used only for big changes that affect the entire group (e.g., the professor updated the assignment 
+requirements, topic change, and new submission link).
+### Answering Questions
+* Directed Questions - If a question is tagged to a specific person, that person is responsible for answering.
+
+* General Questions - If a question is posted without a tag, the first available team member should try to answer within a reasonable timeframe. If unsure, acknowledge the member asking the question so they feel heard.
+
+* No-Silence Rule - No question should go unanswered for more than 12 hours on normal days or ~3 hours on deadline days. If no one answers, the PM (Kate) should follow up with the team. 
+
+* Teamwork/Shared Responsibility - Try to help when possible, even if the question is outside your role, asking clarifying questions to lead another team member to an answer is helpful!

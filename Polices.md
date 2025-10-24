@@ -24,4 +24,4 @@ requirements, topic change, and new submission link).
 
 * Teamwork/Shared Responsibility - Try to help when possible, even if the question is outside your role, asking clarifying questions to lead another team member to an answer is helpful!
 
-#Quality Checking Policy
+# Quality Checking Policy

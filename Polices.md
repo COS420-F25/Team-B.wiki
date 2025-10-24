@@ -25,3 +25,19 @@ requirements, topic change, and new submission link).
 * Teamwork/Shared Responsibility - Try to help when possible, even if the question is outside your role, asking clarifying questions to lead another team member to an answer is helpful!
 
 # Quality Checking Policy
+### Process
+* Every task must be reviewed by another team member before being marked "Done".
+
+* When finished:
+   - comment @name for review: with a short summary or "see comments in           document"
+   - Move the task to waiting for review.
+
+* The reviewer checks for any issues using the rubric. Comment on any issues or missing information. 
+
+* Move the task to DONE(if no issues) or IN PROGRESS(if revisions needed).
+### Guidelines
+* Give constructive feedback and be respectful.
+
+* Reviews should be done at least 24 hours before the assignment is due.
+
+
